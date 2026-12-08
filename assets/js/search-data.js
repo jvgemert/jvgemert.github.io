@@ -872,4 +872,7 @@ ninja.data = [{
           section: "News",},{id: "news-keynote-presentation-at-the-ellis-delft-symposium-called-should-we-stop-doing-deep-learning-research-in-times-of-ai",
           title: 'Keynote presentation. At the ELLIS Delft Symposium called Should we stop doing Deep...',
           description: "",
+          section: "News",},{id: "news-organization-organizing-the-sixth-workshop-on-metascience-for-machine-learning-with-this-schedule",
+          title: 'Organization. Organizing the sixth workshop on metascience for machine learning, with this schedule....',
+          description: "",
           section: "News",},];
